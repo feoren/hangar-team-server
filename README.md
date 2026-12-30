@@ -1,5 +1,8 @@
 <p align="center">
-  <a href="https://www.hangarverse.com/products/team-server"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/logos/hangar-server.svg" alt="Hangar Team Server logo" width="96" height="96"></a>
+  <a href="https://www.hangarverse.com/products/team-server"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/feoren/feoren/main/assets/family/hangar-team-server-light.webp">
+    <img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/family/hangar-team-server-dark.webp" alt="Hangar Team Server: a hall shaped like a T with five connected agents, and below it the pages for the team and the license in the browser" width="100%">
+  </picture></a>
 </p>
 
 <h1 align="center">Hangar Team Server</h1>
